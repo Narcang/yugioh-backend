@@ -5,6 +5,7 @@ import numpy as np
 import pickle
 import os
 from downloader import compute_phash, download_and_hash
+import requests
 
 app = FastAPI()
 
@@ -16,18 +17,56 @@ app.add_middleware(
 )
 
 DB_FILE = "data/db/phash_db.pkl"
+POKEMON_DB_FILE = "data/db/pokemon_db.json"
+MAGIC_DB_FILE = "data/db/magic_db.json"
+ONEPIECE_DB_FILE = "data/db/onepiece_db.json"
 db = {}
+pokemon_db = {}
+magic_db = {}
+onepiece_db = {}
 
 # Load DB on startup
 @app.on_event("startup")
 async def startup_event():
-    global db
+    global db, pokemon_db, magic_db, onepiece_db
+    
+    # Load Yu-Gi-Oh database
     if os.path.exists(DB_FILE):
         with open(DB_FILE, 'rb') as f:
             db = pickle.load(f)
-        print(f"Loaded {len(db)} cards into memory.")
+        print(f"Loaded {len(db)} Yu-Gi-Oh cards into memory.")
     else:
-        print("DB not found. Please run /update_db")
+        print("Yu-Gi-Oh DB not found. Please run /update_db")
+    
+    # Load Pokemon database
+    if os.path.exists(POKEMON_DB_FILE):
+        with open(POKEMON_DB_FILE, 'r', encoding='utf-8') as f:
+            pokemon_db = json.load(f)
+        print(f"Loaded {len(pokemon_db)} Pokemon cards into memory.")
+    else:
+        print("Pokemon DB not found. Run: python pokemon_loader.py")
+
+    # Load Magic database
+    if os.path.exists(MAGIC_DB_FILE):
+        try:
+            with open(MAGIC_DB_FILE, 'r', encoding='utf-8') as f:
+                magic_db = json.load(f)
+            print(f"Loaded {len(magic_db)} Magic cards into memory.")
+        except Exception as e:
+            print(f"Error loading Magic DB: {e}")
+    else:
+        print("Magic DB not found. Run: python magic_loader.py")
+
+    # Load One Piece database
+    if os.path.exists(ONEPIECE_DB_FILE):
+        try:
+            with open(ONEPIECE_DB_FILE, 'r', encoding='utf-8') as f:
+                onepiece_db = json.load(f)
+            print(f"Loaded {len(onepiece_db)} One Piece cards into memory.")
+        except Exception as e:
+            print(f"Error loading One Piece DB: {e}")
+    else:
+        print("One Piece DB not found. Run: python onepiece_loader.py")
 
 @app.post("/update_db")
 async def update_database():
@@ -129,6 +168,271 @@ async def search_card(q: str):
                 
     return {"results": results}
 
+
+# ---------------------------------------------------------
+# POKEMON LOGIC
+# ---------------------------------------------------------
+
+POKEMON_API_URL = "https://api.pokemontcg.io/v2/cards"
+# API Key from pokemon_loader.py (or env var in production)
+POKEMON_API_KEY = "b8c54c7d-be4f-437b-9784-da79bb48da9d"
+
+searched_queries = set()
+
+def save_pokemon_db():
+    """Save the current in-memory pokemon_db to the JSON file"""
+    try:
+        with open(POKEMON_DB_FILE, 'w', encoding='utf-8') as f:
+            json.dump(pokemon_db, f, indent=2, ensure_ascii=False)
+        print(f"Saved {len(pokemon_db)} Pokemon cards to DB.")
+    except Exception as e:
+        print(f"Error saving Pokemon DB: {e}")
+
+def save_magic_db():
+    """Save the current in-memory magic_db to the JSON file"""
+    try:
+        with open(MAGIC_DB_FILE, 'w', encoding='utf-8') as f:
+            json.dump(magic_db, f, indent=2, ensure_ascii=False)
+        print(f"Saved {len(magic_db)} Magic cards to DB.")
+    except Exception as e:
+        print(f"Error saving Magic DB: {e}")
+
+@app.get("/pokemon/search")
+async def search_pokemon_card(q: str):
+    """
+    Search Pokemon cards by name.
+    1. Local Search (Fast)
+    2. External API Fallback (if few results)
+    3. Cache new results locally
+    """
+    if pokemon_db is None:
+        return {"error": "Pokemon database not loaded"}
+    
+    q_lower = q.lower()
+    results = []
+    
+    # 1. Local Search
+    # -----------------------------------------------------
+    for card_id, data in pokemon_db.items():
+        if q_lower in data['name'].lower():
+            results.append({
+                "id": data['id'],
+                "name": data['name'],
+                "image_url": data['image_url'],
+                "set": data.get('set', 'Unknown'),
+                "number": data.get('number', '')
+            })
+            
+    print(f"[Pokemon] Local search for '{q}': found {len(results)} matches.")
+
+    # 2. External Fallback (if logical)
+    # -----------------------------------------------------
+    # If we have very few results matching the exact query, try the API
+    # 2. External Fallback (if logical)
+    # -----------------------------------------------------
+    # If we have very few results matching the exact query, try the API
+    if len(results) < 5 and q_lower not in searched_queries:
+        # Mark as searched to prevent spamming API for same term
+        searched_queries.add(q_lower)
+        print(f"[Pokemon] Fetching from external API for '{q}'...")
+        try:
+            headers = {"X-Api-Key": POKEMON_API_KEY}
+            # Search loosely for name containing q
+            api_query = f'name:"*{q}*"'
+            resp = requests.get(
+                f"{POKEMON_API_URL}",
+                params={"q": api_query, "pageSize": 10},
+                headers=headers,
+                timeout=5
+            )
+
+            if resp.status_code == 200:
+                data = resp.json()
+                external_cards = data.get('data', [])
+                
+                new_cards_added = False
+                
+                for card in external_cards:
+                    card_id = card.get('id')
+                    
+                    # If this card is NOT in our DB, add it
+                    if card_id and card_id not in pokemon_db:
+                        # Normalize data
+                        new_entry = {
+                            'id': card_id,
+                            'name': card.get('name', 'Unknown'),
+                            'image_url': card.get('images', {}).get('large') or card.get('images', {}).get('small', ''),
+                            'set': card.get('set', {}).get('name', 'Unknown'),
+                            'number': card.get('number', ''),
+                            'types': card.get('types', []),
+                            'supertype': card.get('supertype', '')
+                        }
+                        
+                        # Add to memory
+                        pokemon_db[card_id] = new_entry
+                        new_cards_added = True
+                        
+                        # Add to current results list if not already present
+                        # (Check optimization: avoid duplicates if local search found it but logic says it shouldn't have)
+                        if not any(r['id'] == card_id for r in results):
+                            results.append({
+                                "id": new_entry['id'],
+                                "name": new_entry['name'],
+                                "image_url": new_entry['image_url'],
+                                "set": new_entry['set'],
+                                "number": new_entry['number']
+                            })
+                            
+                if new_cards_added:
+                    print(f"[Pokemon] Cached {len(external_cards)} new cards from API.")
+                    # Persist to disk
+                    save_pokemon_db()
+            else:
+                print(f"[Pokemon] API Error: {resp.status_code}")
+                
+        except Exception as e:
+            print(f"[Pokemon] External search failed: {e}")
+
+    # Limit final results
+    return {"results": results[:20]}
+
+
+# ---------------------------------------------------------
+# MAGIC LOGIC
+# ---------------------------------------------------------
+
+magic_searched_queries = set()
+
+@app.get("/magic/search")
+async def search_magic_card(q: str):
+    """
+    Search Magic cards via Scryfall.
+    1. Local Search
+    2. Scryfall API Fallback
+    3. Cache new results
+    """
+    if magic_db is None:
+        return {"error": "Magic database not loaded"}
+
+    q_lower = q.lower()
+    results = []
+
+    # 1. Local Search
+    # -----------------------------------------------------
+    for card_id, data in magic_db.items():
+        if q_lower in data['name'].lower():
+             results.append({
+                "id": data['id'],
+                "name": data['name'],
+                "image_url": data['image_url'],
+                "set": data.get('set', ''),
+                "rarity": data.get('rarity', ''),
+                "type": data.get('type', ''),
+                "oracle_text": data.get('oracle_text', '')
+            })
+
+    print(f"[Magic] Local search for '{q}': found {len(results)} matches.")
+
+    # 2. External Fallback
+    # -----------------------------------------------------
+    if len(results) < 5 and q_lower not in magic_searched_queries:
+        magic_searched_queries.add(q_lower)
+        print(f"[Magic] Fetching from Scryfall for '{q}'...")
+        
+        try:
+            # Scryfall Fuzzy Search
+            resp = requests.get(
+                "https://api.scryfall.com/cards/search",
+                params={"q": q},
+                timeout=5
+            )
+            
+            if resp.status_code == 200:
+                data = resp.json()
+                external_cards = data.get('data', [])
+                new_cards_added = False
+                
+                for card in external_cards:
+                    card_id = card.get('id')
+                    
+                    if card_id and card_id not in magic_db:
+                        # Handle Images
+                        image_url = ""
+                        if 'image_uris' in card:
+                             image_url = card['image_uris'].get('normal') or card['image_uris'].get('small')
+                        elif 'card_faces' in card and 'image_uris' in card['card_faces'][0]:
+                             image_url = card['card_faces'][0]['image_uris'].get('normal')
+                        
+                        new_entry = {
+                            "id": card_id,
+                            "name": card.get('name'),
+                            "image_url": image_url,
+                            "set": card.get('set_name'),
+                            "rarity": card.get('rarity'),
+                            "cmc": card.get('cmc'),
+                            "type": card.get('type_line'),
+                            "oracle_text": card.get('oracle_text')
+                        }
+                        
+                        magic_db[card_id] = new_entry
+                        new_cards_added = True
+                        
+                        if not any(r['id'] == card_id for r in results):
+                            results.append(new_entry)
+                            
+                if new_cards_added:
+                    print(f"[Magic] Cached {len(external_cards)} new cards from Scryfall.")
+                    save_magic_db()
+                    
+            elif resp.status_code == 404:
+                print(f"[Magic] No cards found on Scryfall for '{q}'.")
+            else:
+                 print(f"[Magic] Scryfall Error: {resp.status_code}")
+
+        except Exception as e:
+            print(f"[Magic] External search failed: {e}")
+
+    return {"results": results[:20]}
+
+
+# ---------------------------------------------------------
+# ONE PIECE LOGIC  
+# ---------------------------------------------------------
+
+@app.get("/onepiece/search")
+async def search_onepiece_card(q: str):
+    """
+    Search One Piece cards.
+    Since we have a large local DB, we don't need external fallback.
+    """
+    if onepiece_db is None:
+        return {"error": "One Piece database not loaded"}
+
+    q_lower = q.lower()
+    results = []
+
+    # Local Search
+    for card_id, data in onepiece_db.items():
+        if q_lower in data['name'].lower():
+            results.append({
+                "id": data['id'],
+                "name": data['name'],
+                "image_url": data['image_url'],
+                "set": data.get('set', ''),
+                "rarity": data.get('rarity', ''),
+                "type": data.get('type', ''),
+                "text": data.get('text', ''),
+                "color": data.get('color', ''),
+                "cost": data.get('cost', ''),
+                "power": data.get('power', ''),
+                "counter": data.get('counter', '')
+            })
+
+    print(f"[OnePiece] Search for '{q}': found {len(results)} matches.")
+    return {"results": results[:20]}
+
+
+import json # Ensure json is imported for save logic
 # Monkey patch compute_phash to accept img object directly
 def compute_phash_direct(img):
     try:
@@ -144,3 +448,4 @@ def compute_phash_direct(img):
 # Override the import for the endpoint usage
 import downloader
 downloader.compute_phash = lambda path, img_object=None: compute_phash_direct(img_object) if img_object is not None else compute_phash_direct(cv2.imread(path))
+

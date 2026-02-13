@@ -1,0 +1,2214 @@
+{
+  "hgss4-1": {
+    "id": "hgss4-1",
+    "name": "Aggron",
+    "image_url": "https://images.pokemontcg.io/hgss4/1_hires.png",
+    "set": "HS—Triumphant",
+    "number": "1",
+    "types": [
+      "Metal"
+    ],
+    "supertype": "Pokémon"
+  },
+  "xy5-1": {
+    "id": "xy5-1",
+    "name": "Weedle",
+    "image_url": "https://images.pokemontcg.io/xy5/1_hires.png",
+    "set": "Primal Clash",
+    "number": "1",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "pl1-1": {
+    "id": "pl1-1",
+    "name": "Ampharos",
+    "image_url": "https://images.pokemontcg.io/pl1/1_hires.png",
+    "set": "Platinum",
+    "number": "1",
+    "types": [
+      "Lightning"
+    ],
+    "supertype": "Pokémon"
+  },
+  "dp3-1": {
+    "id": "dp3-1",
+    "name": "Ampharos",
+    "image_url": "https://images.pokemontcg.io/dp3/1_hires.png",
+    "set": "Secret Wonders",
+    "number": "1",
+    "types": [
+      "Lightning"
+    ],
+    "supertype": "Pokémon"
+  },
+  "det1-1": {
+    "id": "det1-1",
+    "name": "Bulbasaur",
+    "image_url": "https://images.pokemontcg.io/det1/1_hires.png",
+    "set": "Detective Pikachu",
+    "number": "1",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "dv1-1": {
+    "id": "dv1-1",
+    "name": "Dratini",
+    "image_url": "https://images.pokemontcg.io/dv1/1_hires.png",
+    "set": "Dragon Vault",
+    "number": "1",
+    "types": [
+      "Dragon"
+    ],
+    "supertype": "Pokémon"
+  },
+  "mcd19-1": {
+    "id": "mcd19-1",
+    "name": "Caterpie",
+    "image_url": "https://images.pokemontcg.io/mcd19/1_hires.png",
+    "set": "McDonald's Collection 2019",
+    "number": "1",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "pl3-1": {
+    "id": "pl3-1",
+    "name": "Absol G",
+    "image_url": "https://images.pokemontcg.io/pl3/1_hires.png",
+    "set": "Supreme Victors",
+    "number": "1",
+    "types": [
+      "Darkness"
+    ],
+    "supertype": "Pokémon"
+  },
+  "ex12-1": {
+    "id": "ex12-1",
+    "name": "Aerodactyl",
+    "image_url": "https://images.pokemontcg.io/ex12/1_hires.png",
+    "set": "Legend Maker",
+    "number": "1",
+    "types": [
+      "Colorless"
+    ],
+    "supertype": "Pokémon"
+  },
+  "ex3-1": {
+    "id": "ex3-1",
+    "name": "Absol",
+    "image_url": "https://images.pokemontcg.io/ex3/1_hires.png",
+    "set": "Dragon",
+    "number": "1",
+    "types": [
+      "Darkness"
+    ],
+    "supertype": "Pokémon"
+  },
+  "ru1-1": {
+    "id": "ru1-1",
+    "name": "Venusaur",
+    "image_url": "https://images.pokemontcg.io/ru1/1_hires.png",
+    "set": "Pokémon Rumble",
+    "number": "1",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "ecard2-H1": {
+    "id": "ecard2-H1",
+    "name": "Ampharos",
+    "image_url": "https://images.pokemontcg.io/ecard2/H1_hires.png",
+    "set": "Aquapolis",
+    "number": "H1",
+    "types": [
+      "Lightning"
+    ],
+    "supertype": "Pokémon"
+  },
+  "base4-1": {
+    "id": "base4-1",
+    "name": "Alakazam",
+    "image_url": "https://images.pokemontcg.io/base4/1_hires.png",
+    "set": "Base Set 2",
+    "number": "1",
+    "types": [
+      "Psychic"
+    ],
+    "supertype": "Pokémon"
+  },
+  "hgss1-1": {
+    "id": "hgss1-1",
+    "name": "Arcanine",
+    "image_url": "https://images.pokemontcg.io/hgss1/1_hires.png",
+    "set": "HeartGold & SoulSilver",
+    "number": "1",
+    "types": [
+      "Fire"
+    ],
+    "supertype": "Pokémon"
+  },
+  "ex11-1": {
+    "id": "ex11-1",
+    "name": "Beedrill δ",
+    "image_url": "https://images.pokemontcg.io/ex11/1_hires.png",
+    "set": "Delta Species",
+    "number": "1",
+    "types": [
+      "Grass",
+      "Metal"
+    ],
+    "supertype": "Pokémon"
+  },
+  "ex7-1": {
+    "id": "ex7-1",
+    "name": "Azumarill",
+    "image_url": "https://images.pokemontcg.io/ex7/1_hires.png",
+    "set": "Team Rocket Returns",
+    "number": "1",
+    "types": [
+      "Water"
+    ],
+    "supertype": "Pokémon"
+  },
+  "gym1-1": {
+    "id": "gym1-1",
+    "name": "Blaine's Moltres",
+    "image_url": "https://images.pokemontcg.io/gym1/1_hires.png",
+    "set": "Gym Heroes",
+    "number": "1",
+    "types": [
+      "Fire"
+    ],
+    "supertype": "Pokémon"
+  },
+  "base3-1": {
+    "id": "base3-1",
+    "name": "Aerodactyl",
+    "image_url": "https://images.pokemontcg.io/base3/1_hires.png",
+    "set": "Fossil",
+    "number": "1",
+    "types": [
+      "Fighting"
+    ],
+    "supertype": "Pokémon"
+  },
+  "sm9-1": {
+    "id": "sm9-1",
+    "name": "Celebi & Venusaur-GX",
+    "image_url": "https://images.pokemontcg.io/sm9/1_hires.png",
+    "set": "Team Up",
+    "number": "1",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "xy2-1": {
+    "id": "xy2-1",
+    "name": "Caterpie",
+    "image_url": "https://images.pokemontcg.io/xy2/1_hires.png",
+    "set": "Flashfire",
+    "number": "1",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "pop6-1": {
+    "id": "pop6-1",
+    "name": "Bastiodon",
+    "image_url": "https://images.pokemontcg.io/pop6/1_hires.png",
+    "set": "POP Series 6",
+    "number": "1",
+    "types": [
+      "Metal"
+    ],
+    "supertype": "Pokémon"
+  },
+  "ecard2-H2": {
+    "id": "ecard2-H2",
+    "name": "Arcanine",
+    "image_url": "https://images.pokemontcg.io/ecard2/H2_hires.png",
+    "set": "Aquapolis",
+    "number": "H2",
+    "types": [
+      "Fire"
+    ],
+    "supertype": "Pokémon"
+  },
+  "hgss4-2": {
+    "id": "hgss4-2",
+    "name": "Altaria",
+    "image_url": "https://images.pokemontcg.io/hgss4/2_hires.png",
+    "set": "HS—Triumphant",
+    "number": "2",
+    "types": [
+      "Colorless"
+    ],
+    "supertype": "Pokémon"
+  },
+  "pl1-2": {
+    "id": "pl1-2",
+    "name": "Blastoise",
+    "image_url": "https://images.pokemontcg.io/pl1/2_hires.png",
+    "set": "Platinum",
+    "number": "2",
+    "types": [
+      "Water"
+    ],
+    "supertype": "Pokémon"
+  },
+  "ex3-2": {
+    "id": "ex3-2",
+    "name": "Altaria",
+    "image_url": "https://images.pokemontcg.io/ex3/2_hires.png",
+    "set": "Dragon",
+    "number": "2",
+    "types": [
+      "Colorless"
+    ],
+    "supertype": "Pokémon"
+  },
+  "dp3-2": {
+    "id": "dp3-2",
+    "name": "Blastoise",
+    "image_url": "https://images.pokemontcg.io/dp3/2_hires.png",
+    "set": "Secret Wonders",
+    "number": "2",
+    "types": [
+      "Water"
+    ],
+    "supertype": "Pokémon"
+  },
+  "base3-2": {
+    "id": "base3-2",
+    "name": "Articuno",
+    "image_url": "https://images.pokemontcg.io/base3/2_hires.png",
+    "set": "Fossil",
+    "number": "2",
+    "types": [
+      "Water"
+    ],
+    "supertype": "Pokémon"
+  },
+  "pl3-2": {
+    "id": "pl3-2",
+    "name": "Blaziken FB",
+    "image_url": "https://images.pokemontcg.io/pl3/2_hires.png",
+    "set": "Supreme Victors",
+    "number": "2",
+    "types": [
+      "Fire"
+    ],
+    "supertype": "Pokémon"
+  },
+  "ex11-2": {
+    "id": "ex11-2",
+    "name": "Crobat δ",
+    "image_url": "https://images.pokemontcg.io/ex11/2_hires.png",
+    "set": "Delta Species",
+    "number": "2",
+    "types": [
+      "Grass",
+      "Metal"
+    ],
+    "supertype": "Pokémon"
+  },
+  "pop6-2": {
+    "id": "pop6-2",
+    "name": "Lucario",
+    "image_url": "https://images.pokemontcg.io/pop6/2_hires.png",
+    "set": "POP Series 6",
+    "number": "2",
+    "types": [
+      "Fighting"
+    ],
+    "supertype": "Pokémon"
+  },
+  "xy2-2": {
+    "id": "xy2-2",
+    "name": "Metapod",
+    "image_url": "https://images.pokemontcg.io/xy2/2_hires.png",
+    "set": "Flashfire",
+    "number": "2",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "base4-2": {
+    "id": "base4-2",
+    "name": "Blastoise",
+    "image_url": "https://images.pokemontcg.io/base4/2_hires.png",
+    "set": "Base Set 2",
+    "number": "2",
+    "types": [
+      "Water"
+    ],
+    "supertype": "Pokémon"
+  },
+  "gym1-2": {
+    "id": "gym1-2",
+    "name": "Brock's Rhydon",
+    "image_url": "https://images.pokemontcg.io/gym1/2_hires.png",
+    "set": "Gym Heroes",
+    "number": "2",
+    "types": [
+      "Fighting"
+    ],
+    "supertype": "Pokémon"
+  },
+  "hgss1-2": {
+    "id": "hgss1-2",
+    "name": "Azumarill",
+    "image_url": "https://images.pokemontcg.io/hgss1/2_hires.png",
+    "set": "HeartGold & SoulSilver",
+    "number": "2",
+    "types": [
+      "Water"
+    ],
+    "supertype": "Pokémon"
+  },
+  "det1-2": {
+    "id": "det1-2",
+    "name": "Ludicolo",
+    "image_url": "https://images.pokemontcg.io/det1/2_hires.png",
+    "set": "Detective Pikachu",
+    "number": "2",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "sm9-2": {
+    "id": "sm9-2",
+    "name": "Weedle",
+    "image_url": "https://images.pokemontcg.io/sm9/2_hires.png",
+    "set": "Team Up",
+    "number": "2",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "ex12-2": {
+    "id": "ex12-2",
+    "name": "Aggron",
+    "image_url": "https://images.pokemontcg.io/ex12/2_hires.png",
+    "set": "Legend Maker",
+    "number": "2",
+    "types": [
+      "Metal"
+    ],
+    "supertype": "Pokémon"
+  },
+  "ex7-2": {
+    "id": "ex7-2",
+    "name": "Dark Ampharos",
+    "image_url": "https://images.pokemontcg.io/ex7/2_hires.png",
+    "set": "Team Rocket Returns",
+    "number": "2",
+    "types": [
+      "Lightning",
+      "Darkness"
+    ],
+    "supertype": "Pokémon"
+  },
+  "ru1-2": {
+    "id": "ru1-2",
+    "name": "Cherrim",
+    "image_url": "https://images.pokemontcg.io/ru1/2_hires.png",
+    "set": "Pokémon Rumble",
+    "number": "2",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "mcd19-2": {
+    "id": "mcd19-2",
+    "name": "Alolan Exeggutor",
+    "image_url": "https://images.pokemontcg.io/mcd19/2_hires.png",
+    "set": "McDonald's Collection 2019",
+    "number": "2",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "xy5-2": {
+    "id": "xy5-2",
+    "name": "Kakuna",
+    "image_url": "https://images.pokemontcg.io/xy5/2_hires.png",
+    "set": "Primal Clash",
+    "number": "2",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "xy11-1": {
+    "id": "xy11-1",
+    "name": "Tangela",
+    "image_url": "https://images.pokemontcg.io/xy11/1_hires.png",
+    "set": "Steam Siege",
+    "number": "1",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "ex14-1": {
+    "id": "ex14-1",
+    "name": "Banette",
+    "image_url": "https://images.pokemontcg.io/ex14/1_hires.png",
+    "set": "Crystal Guardians",
+    "number": "1",
+    "types": [
+      "Psychic"
+    ],
+    "supertype": "Pokémon"
+  },
+  "sm12-1": {
+    "id": "sm12-1",
+    "name": "Venusaur & Snivy-GX",
+    "image_url": "https://images.pokemontcg.io/sm12/1_hires.png",
+    "set": "Cosmic Eclipse",
+    "number": "1",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "bw1-1": {
+    "id": "bw1-1",
+    "name": "Snivy",
+    "image_url": "https://images.pokemontcg.io/bw1/1_hires.png",
+    "set": "Black & White",
+    "number": "1",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "sm115-1": {
+    "id": "sm115-1",
+    "name": "Caterpie",
+    "image_url": "https://images.pokemontcg.io/sm115/1_hires.png",
+    "set": "Hidden Fates",
+    "number": "1",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "si1-1": {
+    "id": "si1-1",
+    "name": "Mew",
+    "image_url": "https://images.pokemontcg.io/si1/1_hires.png",
+    "set": "Southern Islands",
+    "number": "1",
+    "types": [
+      "Psychic"
+    ],
+    "supertype": "Pokémon"
+  },
+  "dp1-1": {
+    "id": "dp1-1",
+    "name": "Dialga",
+    "image_url": "https://images.pokemontcg.io/dp1/1_hires.png",
+    "set": "Diamond & Pearl",
+    "number": "1",
+    "types": [
+      "Metal"
+    ],
+    "supertype": "Pokémon"
+  },
+  "sm3-1": {
+    "id": "sm3-1",
+    "name": "Caterpie",
+    "image_url": "https://images.pokemontcg.io/sm3/1_hires.png",
+    "set": "Burning Shadows",
+    "number": "1",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "pop7-1": {
+    "id": "pop7-1",
+    "name": "Ampharos",
+    "image_url": "https://images.pokemontcg.io/pop7/1_hires.png",
+    "set": "POP Series 7",
+    "number": "1",
+    "types": [
+      "Lightning"
+    ],
+    "supertype": "Pokémon"
+  },
+  "gym2-1": {
+    "id": "gym2-1",
+    "name": "Blaine's Arcanine",
+    "image_url": "https://images.pokemontcg.io/gym2/1_hires.png",
+    "set": "Gym Challenge",
+    "number": "1",
+    "types": [
+      "Fire"
+    ],
+    "supertype": "Pokémon"
+  },
+  "col1-1": {
+    "id": "col1-1",
+    "name": "Clefable",
+    "image_url": "https://images.pokemontcg.io/col1/1_hires.png",
+    "set": "Call of Legends",
+    "number": "1",
+    "types": [
+      "Colorless"
+    ],
+    "supertype": "Pokémon"
+  },
+  "ex9-1": {
+    "id": "ex9-1",
+    "name": "Blaziken",
+    "image_url": "https://images.pokemontcg.io/ex9/1_hires.png",
+    "set": "Emerald",
+    "number": "1",
+    "types": [
+      "Fire"
+    ],
+    "supertype": "Pokémon"
+  },
+  "bw10-1": {
+    "id": "bw10-1",
+    "name": "Surskit",
+    "image_url": "https://images.pokemontcg.io/bw10/1_hires.png",
+    "set": "Plasma Blast",
+    "number": "1",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "swsh35-1": {
+    "id": "swsh35-1",
+    "name": "Venusaur V",
+    "image_url": "https://images.pokemontcg.io/swsh35/1_hires.png",
+    "set": "Champion's Path",
+    "number": "1",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "xy7-1": {
+    "id": "xy7-1",
+    "name": "Oddish",
+    "image_url": "https://images.pokemontcg.io/xy7/1_hires.png",
+    "set": "Ancient Origins",
+    "number": "1",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "sm1-1": {
+    "id": "sm1-1",
+    "name": "Caterpie",
+    "image_url": "https://images.pokemontcg.io/sm1/1_hires.png",
+    "set": "Sun & Moon",
+    "number": "1",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "ex13-1": {
+    "id": "ex13-1",
+    "name": "Armaldo δ",
+    "image_url": "https://images.pokemontcg.io/ex13/1_hires.png",
+    "set": "Holon Phantoms",
+    "number": "1",
+    "types": [
+      "Fighting",
+      "Metal"
+    ],
+    "supertype": "Pokémon"
+  },
+  "dv1-2": {
+    "id": "dv1-2",
+    "name": "Dratini",
+    "image_url": "https://images.pokemontcg.io/dv1/2_hires.png",
+    "set": "Dragon Vault",
+    "number": "2",
+    "types": [
+      "Dragon"
+    ],
+    "supertype": "Pokémon"
+  },
+  "ecard2-H3": {
+    "id": "ecard2-H3",
+    "name": "Ariados",
+    "image_url": "https://images.pokemontcg.io/ecard2/H3_hires.png",
+    "set": "Aquapolis",
+    "number": "H3",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "sm12-2": {
+    "id": "sm12-2",
+    "name": "Oddish",
+    "image_url": "https://images.pokemontcg.io/sm12/2_hires.png",
+    "set": "Cosmic Eclipse",
+    "number": "2",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "ex9-2": {
+    "id": "ex9-2",
+    "name": "Deoxys",
+    "image_url": "https://images.pokemontcg.io/ex9/2_hires.png",
+    "set": "Emerald",
+    "number": "2",
+    "types": [
+      "Psychic"
+    ],
+    "supertype": "Pokémon"
+  },
+  "bw1-2": {
+    "id": "bw1-2",
+    "name": "Snivy",
+    "image_url": "https://images.pokemontcg.io/bw1/2_hires.png",
+    "set": "Black & White",
+    "number": "2",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "base4-3": {
+    "id": "base4-3",
+    "name": "Chansey",
+    "image_url": "https://images.pokemontcg.io/base4/3_hires.png",
+    "set": "Base Set 2",
+    "number": "3",
+    "types": [
+      "Colorless"
+    ],
+    "supertype": "Pokémon"
+  },
+  "ru1-3": {
+    "id": "ru1-3",
+    "name": "Ninetales",
+    "image_url": "https://images.pokemontcg.io/ru1/3_hires.png",
+    "set": "Pokémon Rumble",
+    "number": "3",
+    "types": [
+      "Fire"
+    ],
+    "supertype": "Pokémon"
+  },
+  "xy5-3": {
+    "id": "xy5-3",
+    "name": "Beedrill",
+    "image_url": "https://images.pokemontcg.io/xy5/3_hires.png",
+    "set": "Primal Clash",
+    "number": "3",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "pop6-3": {
+    "id": "pop6-3",
+    "name": "Manaphy",
+    "image_url": "https://images.pokemontcg.io/pop6/3_hires.png",
+    "set": "POP Series 6",
+    "number": "3",
+    "types": [
+      "Water"
+    ],
+    "supertype": "Pokémon"
+  },
+  "si1-2": {
+    "id": "si1-2",
+    "name": "Pidgeot",
+    "image_url": "https://images.pokemontcg.io/si1/2_hires.png",
+    "set": "Southern Islands",
+    "number": "2",
+    "types": [
+      "Colorless"
+    ],
+    "supertype": "Pokémon"
+  },
+  "ex11-3": {
+    "id": "ex11-3",
+    "name": "Dragonite δ",
+    "image_url": "https://images.pokemontcg.io/ex11/3_hires.png",
+    "set": "Delta Species",
+    "number": "3",
+    "types": [
+      "Lightning",
+      "Metal"
+    ],
+    "supertype": "Pokémon"
+  },
+  "pl3-3": {
+    "id": "pl3-3",
+    "name": "Drifblim FB",
+    "image_url": "https://images.pokemontcg.io/pl3/3_hires.png",
+    "set": "Supreme Victors",
+    "number": "3",
+    "types": [
+      "Psychic"
+    ],
+    "supertype": "Pokémon"
+  },
+  "base3-3": {
+    "id": "base3-3",
+    "name": "Ditto",
+    "image_url": "https://images.pokemontcg.io/base3/3_hires.png",
+    "set": "Fossil",
+    "number": "3",
+    "types": [
+      "Colorless"
+    ],
+    "supertype": "Pokémon"
+  },
+  "hgss1-3": {
+    "id": "hgss1-3",
+    "name": "Clefable",
+    "image_url": "https://images.pokemontcg.io/hgss1/3_hires.png",
+    "set": "HeartGold & SoulSilver",
+    "number": "3",
+    "types": [
+      "Colorless"
+    ],
+    "supertype": "Pokémon"
+  },
+  "ex13-2": {
+    "id": "ex13-2",
+    "name": "Cradily δ",
+    "image_url": "https://images.pokemontcg.io/ex13/2_hires.png",
+    "set": "Holon Phantoms",
+    "number": "2",
+    "types": [
+      "Darkness",
+      "Metal"
+    ],
+    "supertype": "Pokémon"
+  },
+  "hgss4-3": {
+    "id": "hgss4-3",
+    "name": "Celebi",
+    "image_url": "https://images.pokemontcg.io/hgss4/3_hires.png",
+    "set": "HS—Triumphant",
+    "number": "3",
+    "types": [
+      "Psychic"
+    ],
+    "supertype": "Pokémon"
+  },
+  "xy7-2": {
+    "id": "xy7-2",
+    "name": "Gloom",
+    "image_url": "https://images.pokemontcg.io/xy7/2_hires.png",
+    "set": "Ancient Origins",
+    "number": "2",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "bw10-2": {
+    "id": "bw10-2",
+    "name": "Masquerain",
+    "image_url": "https://images.pokemontcg.io/bw10/2_hires.png",
+    "set": "Plasma Blast",
+    "number": "2",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "ex7-3": {
+    "id": "ex7-3",
+    "name": "Dark Crobat",
+    "image_url": "https://images.pokemontcg.io/ex7/3_hires.png",
+    "set": "Team Rocket Returns",
+    "number": "3",
+    "types": [
+      "Grass",
+      "Darkness"
+    ],
+    "supertype": "Pokémon"
+  },
+  "ex12-3": {
+    "id": "ex12-3",
+    "name": "Cradily",
+    "image_url": "https://images.pokemontcg.io/ex12/3_hires.png",
+    "set": "Legend Maker",
+    "number": "3",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "swsh35-2": {
+    "id": "swsh35-2",
+    "name": "Weedle",
+    "image_url": "https://images.pokemontcg.io/swsh35/2_hires.png",
+    "set": "Champion's Path",
+    "number": "2",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "gym2-2": {
+    "id": "gym2-2",
+    "name": "Blaine's Charizard",
+    "image_url": "https://images.pokemontcg.io/gym2/2_hires.png",
+    "set": "Gym Challenge",
+    "number": "2",
+    "types": [
+      "Fire"
+    ],
+    "supertype": "Pokémon"
+  },
+  "xy2-3": {
+    "id": "xy2-3",
+    "name": "Butterfree",
+    "image_url": "https://images.pokemontcg.io/xy2/3_hires.png",
+    "set": "Flashfire",
+    "number": "3",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "xy11-2": {
+    "id": "xy11-2",
+    "name": "Tangrowth",
+    "image_url": "https://images.pokemontcg.io/xy11/2_hires.png",
+    "set": "Steam Siege",
+    "number": "2",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "det1-3": {
+    "id": "det1-3",
+    "name": "Morelull",
+    "image_url": "https://images.pokemontcg.io/det1/3_hires.png",
+    "set": "Detective Pikachu",
+    "number": "3",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "ex3-3": {
+    "id": "ex3-3",
+    "name": "Crawdaunt",
+    "image_url": "https://images.pokemontcg.io/ex3/3_hires.png",
+    "set": "Dragon",
+    "number": "3",
+    "types": [
+      "Water"
+    ],
+    "supertype": "Pokémon"
+  },
+  "dv1-3": {
+    "id": "dv1-3",
+    "name": "Dragonair",
+    "image_url": "https://images.pokemontcg.io/dv1/3_hires.png",
+    "set": "Dragon Vault",
+    "number": "3",
+    "types": [
+      "Dragon"
+    ],
+    "supertype": "Pokémon"
+  },
+  "sm9-3": {
+    "id": "sm9-3",
+    "name": "Weedle",
+    "image_url": "https://images.pokemontcg.io/sm9/3_hires.png",
+    "set": "Team Up",
+    "number": "3",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "pop7-2": {
+    "id": "pop7-2",
+    "name": "Gallade",
+    "image_url": "https://images.pokemontcg.io/pop7/2_hires.png",
+    "set": "POP Series 7",
+    "number": "2",
+    "types": [
+      "Fighting"
+    ],
+    "supertype": "Pokémon"
+  },
+  "sm1-2": {
+    "id": "sm1-2",
+    "name": "Metapod",
+    "image_url": "https://images.pokemontcg.io/sm1/2_hires.png",
+    "set": "Sun & Moon",
+    "number": "2",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "mcd19-3": {
+    "id": "mcd19-3",
+    "name": "Magmar",
+    "image_url": "https://images.pokemontcg.io/mcd19/3_hires.png",
+    "set": "McDonald's Collection 2019",
+    "number": "3",
+    "types": [
+      "Fire"
+    ],
+    "supertype": "Pokémon"
+  },
+  "col1-2": {
+    "id": "col1-2",
+    "name": "Deoxys",
+    "image_url": "https://images.pokemontcg.io/col1/2_hires.png",
+    "set": "Call of Legends",
+    "number": "2",
+    "types": [
+      "Psychic"
+    ],
+    "supertype": "Pokémon"
+  },
+  "pl1-3": {
+    "id": "pl1-3",
+    "name": "Blaziken",
+    "image_url": "https://images.pokemontcg.io/pl1/3_hires.png",
+    "set": "Platinum",
+    "number": "3",
+    "types": [
+      "Fire"
+    ],
+    "supertype": "Pokémon"
+  },
+  "sm115-2": {
+    "id": "sm115-2",
+    "name": "Metapod",
+    "image_url": "https://images.pokemontcg.io/sm115/2_hires.png",
+    "set": "Hidden Fates",
+    "number": "2",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "gym1-3": {
+    "id": "gym1-3",
+    "name": "Erika's Clefable",
+    "image_url": "https://images.pokemontcg.io/gym1/3_hires.png",
+    "set": "Gym Heroes",
+    "number": "3",
+    "types": [
+      "Colorless"
+    ],
+    "supertype": "Pokémon"
+  },
+  "dp3-3": {
+    "id": "dp3-3",
+    "name": "Charizard",
+    "image_url": "https://images.pokemontcg.io/dp3/3_hires.png",
+    "set": "Secret Wonders",
+    "number": "3",
+    "types": [
+      "Fire"
+    ],
+    "supertype": "Pokémon"
+  },
+  "sm2-1": {
+    "id": "sm2-1",
+    "name": "Bellsprout",
+    "image_url": "https://images.pokemontcg.io/sm2/1_hires.png",
+    "set": "Guardians Rising",
+    "number": "1",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "base5-1": {
+    "id": "base5-1",
+    "name": "Dark Alakazam",
+    "image_url": "https://images.pokemontcg.io/base5/1_hires.png",
+    "set": "Team Rocket",
+    "number": "1",
+    "types": [
+      "Psychic"
+    ],
+    "supertype": "Pokémon"
+  },
+  "xy4-1": {
+    "id": "xy4-1",
+    "name": "Venonat",
+    "image_url": "https://images.pokemontcg.io/xy4/1_hires.png",
+    "set": "Phantom Forces",
+    "number": "1",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "bw11-1": {
+    "id": "bw11-1",
+    "name": "Tangela",
+    "image_url": "https://images.pokemontcg.io/bw11/1_hires.png",
+    "set": "Legendary Treasures",
+    "number": "1",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "ex4-1": {
+    "id": "ex4-1",
+    "name": "Team Aqua's Cacturne",
+    "image_url": "https://images.pokemontcg.io/ex4/1_hires.png",
+    "set": "Team Magma vs Team Aqua",
+    "number": "1",
+    "types": [
+      "Grass",
+      "Darkness"
+    ],
+    "supertype": "Pokémon"
+  },
+  "bw4-1": {
+    "id": "bw4-1",
+    "name": "Pinsir",
+    "image_url": "https://images.pokemontcg.io/bw4/1_hires.png",
+    "set": "Next Destinies",
+    "number": "1",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "bw9-1": {
+    "id": "bw9-1",
+    "name": "Weedle",
+    "image_url": "https://images.pokemontcg.io/bw9/1_hires.png",
+    "set": "Plasma Freeze",
+    "number": "1",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "base1-1": {
+    "id": "base1-1",
+    "name": "Alakazam",
+    "image_url": "https://images.pokemontcg.io/base1/1_hires.png",
+    "set": "Base",
+    "number": "1",
+    "types": [
+      "Psychic"
+    ],
+    "supertype": "Pokémon"
+  },
+  "pop3-1": {
+    "id": "pop3-1",
+    "name": "Blastoise",
+    "image_url": "https://images.pokemontcg.io/pop3/1_hires.png",
+    "set": "POP Series 3",
+    "number": "1",
+    "types": [
+      "Water"
+    ],
+    "supertype": "Pokémon"
+  },
+  "dp4-1": {
+    "id": "dp4-1",
+    "name": "Blaziken",
+    "image_url": "https://images.pokemontcg.io/dp4/1_hires.png",
+    "set": "Great Encounters",
+    "number": "1",
+    "types": [
+      "Fire"
+    ],
+    "supertype": "Pokémon"
+  },
+  "bw7-1": {
+    "id": "bw7-1",
+    "name": "Oddish",
+    "image_url": "https://images.pokemontcg.io/bw7/1_hires.png",
+    "set": "Boundaries Crossed",
+    "number": "1",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "ex8-1": {
+    "id": "ex8-1",
+    "name": "Altaria",
+    "image_url": "https://images.pokemontcg.io/ex8/1_hires.png",
+    "set": "Deoxys",
+    "number": "1",
+    "types": [
+      "Colorless"
+    ],
+    "supertype": "Pokémon"
+  },
+  "bw5-1": {
+    "id": "bw5-1",
+    "name": "Bulbasaur",
+    "image_url": "https://images.pokemontcg.io/bw5/1_hires.png",
+    "set": "Dark Explorers",
+    "number": "1",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "pop5-1": {
+    "id": "pop5-1",
+    "name": "Ho-Oh",
+    "image_url": "https://images.pokemontcg.io/pop5/1_hires.png",
+    "set": "POP Series 5",
+    "number": "1",
+    "types": [
+      "Fire"
+    ],
+    "supertype": "Pokémon"
+  },
+  "sm5-1": {
+    "id": "sm5-1",
+    "name": "Exeggcute",
+    "image_url": "https://images.pokemontcg.io/sm5/1_hires.png",
+    "set": "Ultra Prism",
+    "number": "1",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "xy10-1": {
+    "id": "xy10-1",
+    "name": "Shuckle",
+    "image_url": "https://images.pokemontcg.io/xy10/1_hires.png",
+    "set": "Fates Collide",
+    "number": "1",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "sm8-1": {
+    "id": "sm8-1",
+    "name": "Tangela",
+    "image_url": "https://images.pokemontcg.io/sm8/1_hires.png",
+    "set": "Lost Thunder",
+    "number": "1",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "hgss2-1": {
+    "id": "hgss2-1",
+    "name": "Jirachi",
+    "image_url": "https://images.pokemontcg.io/hgss2/1_hires.png",
+    "set": "HS—Unleashed",
+    "number": "1",
+    "types": [
+      "Psychic"
+    ],
+    "supertype": "Pokémon"
+  },
+  "dpp-DP01": {
+    "id": "dpp-DP01",
+    "name": "Turtwig",
+    "image_url": "https://images.pokemontcg.io/dpp/DP01_hires.png",
+    "set": "DP Black Star Promos",
+    "number": "DP01",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "swsh1-1": {
+    "id": "swsh1-1",
+    "name": "Celebi V",
+    "image_url": "https://images.pokemontcg.io/swsh1/1_hires.png",
+    "set": "Sword & Shield",
+    "number": "1",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "basep-1": {
+    "id": "basep-1",
+    "name": "Pikachu",
+    "image_url": "https://images.pokemontcg.io/basep/1_hires.png",
+    "set": "Wizards Black Star Promos",
+    "number": "1",
+    "types": [
+      "Lightning"
+    ],
+    "supertype": "Pokémon"
+  },
+  "swsh4-1": {
+    "id": "swsh4-1",
+    "name": "Weedle",
+    "image_url": "https://images.pokemontcg.io/swsh4/1_hires.png",
+    "set": "Vivid Voltage",
+    "number": "1",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "xy1-1": {
+    "id": "xy1-1",
+    "name": "Venusaur-EX",
+    "image_url": "https://images.pokemontcg.io/xy1/1_hires.png",
+    "set": "XY",
+    "number": "1",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "pop1-1": {
+    "id": "pop1-1",
+    "name": "Blaziken",
+    "image_url": "https://images.pokemontcg.io/pop1/1_hires.png",
+    "set": "POP Series 1",
+    "number": "1",
+    "types": [
+      "Fire"
+    ],
+    "supertype": "Pokémon"
+  },
+  "bw8-1": {
+    "id": "bw8-1",
+    "name": "Turtwig",
+    "image_url": "https://images.pokemontcg.io/bw8/1_hires.png",
+    "set": "Plasma Storm",
+    "number": "1",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "base6-1": {
+    "id": "base6-1",
+    "name": "Alakazam",
+    "image_url": "https://images.pokemontcg.io/base6/1_hires.png",
+    "set": "Legendary Collection",
+    "number": "1",
+    "types": [
+      "Psychic"
+    ],
+    "supertype": "Pokémon"
+  },
+  "pop9-1": {
+    "id": "pop9-1",
+    "name": "Garchomp",
+    "image_url": "https://images.pokemontcg.io/pop9/1_hires.png",
+    "set": "POP Series 9",
+    "number": "1",
+    "types": [
+      "Colorless"
+    ],
+    "supertype": "Pokémon"
+  },
+  "pop4-1": {
+    "id": "pop4-1",
+    "name": "Chimecho δ",
+    "image_url": "https://images.pokemontcg.io/pop4/1_hires.png",
+    "set": "POP Series 4",
+    "number": "1",
+    "types": [
+      "Metal"
+    ],
+    "supertype": "Pokémon"
+  },
+  "neo4-1": {
+    "id": "neo4-1",
+    "name": "Dark Ampharos",
+    "image_url": "https://images.pokemontcg.io/neo4/1_hires.png",
+    "set": "Neo Destiny",
+    "number": "1",
+    "types": [
+      "Lightning"
+    ],
+    "supertype": "Pokémon"
+  },
+  "neo3-1": {
+    "id": "neo3-1",
+    "name": "Ampharos",
+    "image_url": "https://images.pokemontcg.io/neo3/1_hires.png",
+    "set": "Neo Revelation",
+    "number": "1",
+    "types": [
+      "Lightning"
+    ],
+    "supertype": "Pokémon"
+  },
+  "pl4-1": {
+    "id": "pl4-1",
+    "name": "Charizard",
+    "image_url": "https://images.pokemontcg.io/pl4/1_hires.png",
+    "set": "Arceus",
+    "number": "1",
+    "types": [
+      "Fire"
+    ],
+    "supertype": "Pokémon"
+  },
+  "mcd19-4": {
+    "id": "mcd19-4",
+    "name": "Alolan Sandshrew",
+    "image_url": "https://images.pokemontcg.io/mcd19/4_hires.png",
+    "set": "McDonald's Collection 2019",
+    "number": "4",
+    "types": [
+      "Water"
+    ],
+    "supertype": "Pokémon"
+  },
+  "sm115-3": {
+    "id": "sm115-3",
+    "name": "Butterfree",
+    "image_url": "https://images.pokemontcg.io/sm115/3_hires.png",
+    "set": "Hidden Fates",
+    "number": "3",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "base3-4": {
+    "id": "base3-4",
+    "name": "Dragonite",
+    "image_url": "https://images.pokemontcg.io/base3/4_hires.png",
+    "set": "Fossil",
+    "number": "4",
+    "types": [
+      "Colorless"
+    ],
+    "supertype": "Pokémon"
+  },
+  "ex9-3": {
+    "id": "ex9-3",
+    "name": "Exploud",
+    "image_url": "https://images.pokemontcg.io/ex9/3_hires.png",
+    "set": "Emerald",
+    "number": "3",
+    "types": [
+      "Colorless"
+    ],
+    "supertype": "Pokémon"
+  },
+  "pop7-3": {
+    "id": "pop7-3",
+    "name": "Latias",
+    "image_url": "https://images.pokemontcg.io/pop7/3_hires.png",
+    "set": "POP Series 7",
+    "number": "3",
+    "types": [
+      "Colorless"
+    ],
+    "supertype": "Pokémon"
+  },
+  "pop6-4": {
+    "id": "pop6-4",
+    "name": "Pachirisu",
+    "image_url": "https://images.pokemontcg.io/pop6/4_hires.png",
+    "set": "POP Series 6",
+    "number": "4",
+    "types": [
+      "Lightning"
+    ],
+    "supertype": "Pokémon"
+  },
+  "det1-4": {
+    "id": "det1-4",
+    "name": "Charmander",
+    "image_url": "https://images.pokemontcg.io/det1/4_hires.png",
+    "set": "Detective Pikachu",
+    "number": "4",
+    "types": [
+      "Fire"
+    ],
+    "supertype": "Pokémon"
+  },
+  "ex4-2": {
+    "id": "ex4-2",
+    "name": "Team Aqua's Crawdaunt",
+    "image_url": "https://images.pokemontcg.io/ex4/2_hires.png",
+    "set": "Team Magma vs Team Aqua",
+    "number": "2",
+    "types": [
+      "Water",
+      "Darkness"
+    ],
+    "supertype": "Pokémon"
+  },
+  "hgss1-4": {
+    "id": "hgss1-4",
+    "name": "Gyarados",
+    "image_url": "https://images.pokemontcg.io/hgss1/4_hires.png",
+    "set": "HeartGold & SoulSilver",
+    "number": "4",
+    "types": [
+      "Water"
+    ],
+    "supertype": "Pokémon"
+  },
+  "xy1-2": {
+    "id": "xy1-2",
+    "name": "M Venusaur-EX",
+    "image_url": "https://images.pokemontcg.io/xy1/2_hires.png",
+    "set": "XY",
+    "number": "2",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "ex8-2": {
+    "id": "ex8-2",
+    "name": "Beautifly",
+    "image_url": "https://images.pokemontcg.io/ex8/2_hires.png",
+    "set": "Deoxys",
+    "number": "2",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "bw5-2": {
+    "id": "bw5-2",
+    "name": "Ivysaur",
+    "image_url": "https://images.pokemontcg.io/bw5/2_hires.png",
+    "set": "Dark Explorers",
+    "number": "2",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "dpp-DP02": {
+    "id": "dpp-DP02",
+    "name": "Chimchar",
+    "image_url": "https://images.pokemontcg.io/dpp/DP02_hires.png",
+    "set": "DP Black Star Promos",
+    "number": "DP02",
+    "types": [
+      "Fire"
+    ],
+    "supertype": "Pokémon"
+  },
+  "sm2-2": {
+    "id": "sm2-2",
+    "name": "Weepinbell",
+    "image_url": "https://images.pokemontcg.io/sm2/2_hires.png",
+    "set": "Guardians Rising",
+    "number": "2",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "pop4-2": {
+    "id": "pop4-2",
+    "name": "Deoxys δ",
+    "image_url": "https://images.pokemontcg.io/pop4/2_hires.png",
+    "set": "POP Series 4",
+    "number": "2",
+    "types": [
+      "Colorless"
+    ],
+    "supertype": "Pokémon"
+  },
+  "bw7-2": {
+    "id": "bw7-2",
+    "name": "Gloom",
+    "image_url": "https://images.pokemontcg.io/bw7/2_hires.png",
+    "set": "Boundaries Crossed",
+    "number": "2",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "xy4-2": {
+    "id": "xy4-2",
+    "name": "Venomoth",
+    "image_url": "https://images.pokemontcg.io/xy4/2_hires.png",
+    "set": "Phantom Forces",
+    "number": "2",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "col1-3": {
+    "id": "col1-3",
+    "name": "Dialga",
+    "image_url": "https://images.pokemontcg.io/col1/3_hires.png",
+    "set": "Call of Legends",
+    "number": "3",
+    "types": [
+      "Metal"
+    ],
+    "supertype": "Pokémon"
+  },
+  "ex12-4": {
+    "id": "ex12-4",
+    "name": "Delcatty",
+    "image_url": "https://images.pokemontcg.io/ex12/4_hires.png",
+    "set": "Legend Maker",
+    "number": "4",
+    "types": [
+      "Colorless"
+    ],
+    "supertype": "Pokémon"
+  },
+  "bw11-2": {
+    "id": "bw11-2",
+    "name": "Tangrowth",
+    "image_url": "https://images.pokemontcg.io/bw11/2_hires.png",
+    "set": "Legendary Treasures",
+    "number": "2",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "pl1-4": {
+    "id": "pl1-4",
+    "name": "Delcatty",
+    "image_url": "https://images.pokemontcg.io/pl1/4_hires.png",
+    "set": "Platinum",
+    "number": "4",
+    "types": [
+      "Colorless"
+    ],
+    "supertype": "Pokémon"
+  },
+  "swsh35-3": {
+    "id": "swsh35-3",
+    "name": "Kakuna",
+    "image_url": "https://images.pokemontcg.io/swsh35/3_hires.png",
+    "set": "Champion's Path",
+    "number": "3",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "base5-2": {
+    "id": "base5-2",
+    "name": "Dark Arbok",
+    "image_url": "https://images.pokemontcg.io/base5/2_hires.png",
+    "set": "Team Rocket",
+    "number": "2",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "ecard2-H4": {
+    "id": "ecard2-H4",
+    "name": "Azumarill",
+    "image_url": "https://images.pokemontcg.io/ecard2/H4_hires.png",
+    "set": "Aquapolis",
+    "number": "H4",
+    "types": [
+      "Water"
+    ],
+    "supertype": "Pokémon"
+  },
+  "neo4-2": {
+    "id": "neo4-2",
+    "name": "Dark Crobat",
+    "image_url": "https://images.pokemontcg.io/neo4/2_hires.png",
+    "set": "Neo Destiny",
+    "number": "2",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "ex3-4": {
+    "id": "ex3-4",
+    "name": "Flygon",
+    "image_url": "https://images.pokemontcg.io/ex3/4_hires.png",
+    "set": "Dragon",
+    "number": "4",
+    "types": [
+      "Colorless"
+    ],
+    "supertype": "Pokémon"
+  },
+  "xy2-4": {
+    "id": "xy2-4",
+    "name": "Pineco",
+    "image_url": "https://images.pokemontcg.io/xy2/4_hires.png",
+    "set": "Flashfire",
+    "number": "4",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "pop5-2": {
+    "id": "pop5-2",
+    "name": "Lugia",
+    "image_url": "https://images.pokemontcg.io/pop5/2_hires.png",
+    "set": "POP Series 5",
+    "number": "2",
+    "types": [
+      "Psychic"
+    ],
+    "supertype": "Pokémon"
+  },
+  "base6-2": {
+    "id": "base6-2",
+    "name": "Articuno",
+    "image_url": "https://images.pokemontcg.io/base6/2_hires.png",
+    "set": "Legendary Collection",
+    "number": "2",
+    "types": [
+      "Water"
+    ],
+    "supertype": "Pokémon"
+  },
+  "dv1-4": {
+    "id": "dv1-4",
+    "name": "Dragonair",
+    "image_url": "https://images.pokemontcg.io/dv1/4_hires.png",
+    "set": "Dragon Vault",
+    "number": "4",
+    "types": [
+      "Dragon"
+    ],
+    "supertype": "Pokémon"
+  },
+  "ex11-4": {
+    "id": "ex11-4",
+    "name": "Espeon δ",
+    "image_url": "https://images.pokemontcg.io/ex11/4_hires.png",
+    "set": "Delta Species",
+    "number": "4",
+    "types": [
+      "Psychic",
+      "Metal"
+    ],
+    "supertype": "Pokémon"
+  },
+  "dp4-2": {
+    "id": "dp4-2",
+    "name": "Cresselia",
+    "image_url": "https://images.pokemontcg.io/dp4/2_hires.png",
+    "set": "Great Encounters",
+    "number": "2",
+    "types": [
+      "Psychic"
+    ],
+    "supertype": "Pokémon"
+  },
+  "dp1-2": {
+    "id": "dp1-2",
+    "name": "Dusknoir",
+    "image_url": "https://images.pokemontcg.io/dp1/2_hires.png",
+    "set": "Diamond & Pearl",
+    "number": "2",
+    "types": [
+      "Psychic"
+    ],
+    "supertype": "Pokémon"
+  },
+  "gym2-3": {
+    "id": "gym2-3",
+    "name": "Brock's Ninetales",
+    "image_url": "https://images.pokemontcg.io/gym2/3_hires.png",
+    "set": "Gym Challenge",
+    "number": "3",
+    "types": [
+      "Fire"
+    ],
+    "supertype": "Pokémon"
+  },
+  "pop1-2": {
+    "id": "pop1-2",
+    "name": "Metagross",
+    "image_url": "https://images.pokemontcg.io/pop1/2_hires.png",
+    "set": "POP Series 1",
+    "number": "2",
+    "types": [
+      "Metal"
+    ],
+    "supertype": "Pokémon"
+  },
+  "si1-3": {
+    "id": "si1-3",
+    "name": "Onix",
+    "image_url": "https://images.pokemontcg.io/si1/3_hires.png",
+    "set": "Southern Islands",
+    "number": "3",
+    "types": [
+      "Fighting"
+    ],
+    "supertype": "Pokémon"
+  },
+  "dp3-4": {
+    "id": "dp3-4",
+    "name": "Entei",
+    "image_url": "https://images.pokemontcg.io/dp3/4_hires.png",
+    "set": "Secret Wonders",
+    "number": "4",
+    "types": [
+      "Fire"
+    ],
+    "supertype": "Pokémon"
+  },
+  "base4-4": {
+    "id": "base4-4",
+    "name": "Charizard",
+    "image_url": "https://images.pokemontcg.io/base4/4_hires.png",
+    "set": "Base Set 2",
+    "number": "4",
+    "types": [
+      "Fire"
+    ],
+    "supertype": "Pokémon"
+  },
+  "pl4-2": {
+    "id": "pl4-2",
+    "name": "Froslass",
+    "image_url": "https://images.pokemontcg.io/pl4/2_hires.png",
+    "set": "Arceus",
+    "number": "2",
+    "types": [
+      "Water"
+    ],
+    "supertype": "Pokémon"
+  },
+  "bw8-2": {
+    "id": "bw8-2",
+    "name": "Grotle",
+    "image_url": "https://images.pokemontcg.io/bw8/2_hires.png",
+    "set": "Plasma Storm",
+    "number": "2",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "pop3-2": {
+    "id": "pop3-2",
+    "name": "Flareon",
+    "image_url": "https://images.pokemontcg.io/pop3/2_hires.png",
+    "set": "POP Series 3",
+    "number": "2",
+    "types": [
+      "Fire"
+    ],
+    "supertype": "Pokémon"
+  },
+  "xy11-3": {
+    "id": "xy11-3",
+    "name": "Hoppip",
+    "image_url": "https://images.pokemontcg.io/xy11/3_hires.png",
+    "set": "Steam Siege",
+    "number": "3",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "sm3-2": {
+    "id": "sm3-2",
+    "name": "Metapod",
+    "image_url": "https://images.pokemontcg.io/sm3/2_hires.png",
+    "set": "Burning Shadows",
+    "number": "2",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "swsh1-2": {
+    "id": "swsh1-2",
+    "name": "Roselia",
+    "image_url": "https://images.pokemontcg.io/swsh1/2_hires.png",
+    "set": "Sword & Shield",
+    "number": "2",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "pop9-2": {
+    "id": "pop9-2",
+    "name": "Manaphy",
+    "image_url": "https://images.pokemontcg.io/pop9/2_hires.png",
+    "set": "POP Series 9",
+    "number": "2",
+    "types": [
+      "Water"
+    ],
+    "supertype": "Pokémon"
+  },
+  "xy7-3": {
+    "id": "xy7-3",
+    "name": "Vileplume",
+    "image_url": "https://images.pokemontcg.io/xy7/3_hires.png",
+    "set": "Ancient Origins",
+    "number": "3",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "bw10-3": {
+    "id": "bw10-3",
+    "name": "Lileep",
+    "image_url": "https://images.pokemontcg.io/bw10/3_hires.png",
+    "set": "Plasma Blast",
+    "number": "3",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "bw4-2": {
+    "id": "bw4-2",
+    "name": "Seedot",
+    "image_url": "https://images.pokemontcg.io/bw4/2_hires.png",
+    "set": "Next Destinies",
+    "number": "2",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "sm9-4": {
+    "id": "sm9-4",
+    "name": "Kakuna",
+    "image_url": "https://images.pokemontcg.io/sm9/4_hires.png",
+    "set": "Team Up",
+    "number": "4",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "hgss4-4": {
+    "id": "hgss4-4",
+    "name": "Drapion",
+    "image_url": "https://images.pokemontcg.io/hgss4/4_hires.png",
+    "set": "HS—Triumphant",
+    "number": "4",
+    "types": [
+      "Darkness"
+    ],
+    "supertype": "Pokémon"
+  },
+  "ex13-3": {
+    "id": "ex13-3",
+    "name": "Deoxys δ",
+    "image_url": "https://images.pokemontcg.io/ex13/3_hires.png",
+    "set": "Holon Phantoms",
+    "number": "3",
+    "types": [
+      "Darkness"
+    ],
+    "supertype": "Pokémon"
+  },
+  "sm5-2": {
+    "id": "sm5-2",
+    "name": "Yanma",
+    "image_url": "https://images.pokemontcg.io/sm5/2_hires.png",
+    "set": "Ultra Prism",
+    "number": "2",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "sm75-1": {
+    "id": "sm75-1",
+    "name": "Charmander",
+    "image_url": "https://images.pokemontcg.io/sm75/1_hires.png",
+    "set": "Dragon Majesty",
+    "number": "1",
+    "types": [
+      "Fire"
+    ],
+    "supertype": "Pokémon"
+  },
+  "ex10-1": {
+    "id": "ex10-1",
+    "name": "Ampharos",
+    "image_url": "https://images.pokemontcg.io/ex10/1_hires.png",
+    "set": "Unseen Forces",
+    "number": "1",
+    "types": [
+      "Lightning"
+    ],
+    "supertype": "Pokémon"
+  },
+  "bw6-1": {
+    "id": "bw6-1",
+    "name": "Hoppip",
+    "image_url": "https://images.pokemontcg.io/bw6/1_hires.png",
+    "set": "Dragons Exalted",
+    "number": "1",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "si1-4": {
+    "id": "si1-4",
+    "name": "Togepi",
+    "image_url": "https://images.pokemontcg.io/si1/4_hires.png",
+    "set": "Southern Islands",
+    "number": "4",
+    "types": [
+      "Colorless"
+    ],
+    "supertype": "Pokémon"
+  },
+  "bw5-3": {
+    "id": "bw5-3",
+    "name": "Venusaur",
+    "image_url": "https://images.pokemontcg.io/bw5/3_hires.png",
+    "set": "Dark Explorers",
+    "number": "3",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "dp1-3": {
+    "id": "dp1-3",
+    "name": "Electivire",
+    "image_url": "https://images.pokemontcg.io/dp1/3_hires.png",
+    "set": "Diamond & Pearl",
+    "number": "3",
+    "types": [
+      "Lightning"
+    ],
+    "supertype": "Pokémon"
+  },
+  "xy11-4": {
+    "id": "xy11-4",
+    "name": "Skiploom",
+    "image_url": "https://images.pokemontcg.io/xy11/4_hires.png",
+    "set": "Steam Siege",
+    "number": "4",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "hgss4-5": {
+    "id": "hgss4-5",
+    "name": "Mamoswine",
+    "image_url": "https://images.pokemontcg.io/hgss4/5_hires.png",
+    "set": "HS—Triumphant",
+    "number": "5",
+    "types": [
+      "Water"
+    ],
+    "supertype": "Pokémon"
+  },
+  "sm12-3": {
+    "id": "sm12-3",
+    "name": "Gloom",
+    "image_url": "https://images.pokemontcg.io/sm12/3_hires.png",
+    "set": "Cosmic Eclipse",
+    "number": "3",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "ex7-4": {
+    "id": "ex7-4",
+    "name": "Dark Electrode",
+    "image_url": "https://images.pokemontcg.io/ex7/4_hires.png",
+    "set": "Team Rocket Returns",
+    "number": "4",
+    "types": [
+      "Lightning",
+      "Darkness"
+    ],
+    "supertype": "Pokémon"
+  },
+  "sm5-3": {
+    "id": "sm5-3",
+    "name": "Yanmega",
+    "image_url": "https://images.pokemontcg.io/sm5/3_hires.png",
+    "set": "Ultra Prism",
+    "number": "3",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "swsh1-3": {
+    "id": "swsh1-3",
+    "name": "Roselia",
+    "image_url": "https://images.pokemontcg.io/swsh1/3_hires.png",
+    "set": "Sword & Shield",
+    "number": "3",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "pl3-4": {
+    "id": "pl3-4",
+    "name": "Electivire FB",
+    "image_url": "https://images.pokemontcg.io/pl3/4_hires.png",
+    "set": "Supreme Victors",
+    "number": "4",
+    "types": [
+      "Lightning"
+    ],
+    "supertype": "Pokémon"
+  },
+  "hgss1-5": {
+    "id": "hgss1-5",
+    "name": "Hitmontop",
+    "image_url": "https://images.pokemontcg.io/hgss1/5_hires.png",
+    "set": "HeartGold & SoulSilver",
+    "number": "5",
+    "types": [
+      "Fighting"
+    ],
+    "supertype": "Pokémon"
+  },
+  "ex12-5": {
+    "id": "ex12-5",
+    "name": "Gengar",
+    "image_url": "https://images.pokemontcg.io/ex12/5_hires.png",
+    "set": "Legend Maker",
+    "number": "5",
+    "types": [
+      "Psychic"
+    ],
+    "supertype": "Pokémon"
+  },
+  "pl4-3": {
+    "id": "pl4-3",
+    "name": "Heatran",
+    "image_url": "https://images.pokemontcg.io/pl4/3_hires.png",
+    "set": "Arceus",
+    "number": "3",
+    "types": [
+      "Fire"
+    ],
+    "supertype": "Pokémon"
+  },
+  "bw10-4": {
+    "id": "bw10-4",
+    "name": "Cradily",
+    "image_url": "https://images.pokemontcg.io/bw10/4_hires.png",
+    "set": "Plasma Blast",
+    "number": "4",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "pop4-3": {
+    "id": "pop4-3",
+    "name": "Flygon",
+    "image_url": "https://images.pokemontcg.io/pop4/3_hires.png",
+    "set": "POP Series 4",
+    "number": "3",
+    "types": [
+      "Fighting"
+    ],
+    "supertype": "Pokémon"
+  },
+  "ex3-5": {
+    "id": "ex3-5",
+    "name": "Golem",
+    "image_url": "https://images.pokemontcg.io/ex3/5_hires.png",
+    "set": "Dragon",
+    "number": "5",
+    "types": [
+      "Fighting"
+    ],
+    "supertype": "Pokémon"
+  },
+  "swsh4-2": {
+    "id": "swsh4-2",
+    "name": "Kakuna",
+    "image_url": "https://images.pokemontcg.io/swsh4/2_hires.png",
+    "set": "Vivid Voltage",
+    "number": "2",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "xy5-4": {
+    "id": "xy5-4",
+    "name": "Tangela",
+    "image_url": "https://images.pokemontcg.io/xy5/4_hires.png",
+    "set": "Primal Clash",
+    "number": "4",
+    "types": [
+      "Grass"
+    ],
+    "supertype": "Pokémon"
+  },
+  "ex9-4": {
+    "id": "ex9-4",
+    "name": "Gardevoir",
+    "image_url": "https://images.pokemontcg.io/ex9/4_hires.png",
+    "set": "Emerald",
+    "number": "4",
+    "types": [
+      "Psychic"
+    ],
+    "supertype": "Pokémon"
+  },
+  "ex11-5": {
+    "id": "ex11-5",
+    "name": "Flareon δ",
+    "image_url": "https://images.pokemontcg.io/ex11/5_hires.png",
+    "set": "Delta Species",
+    "number": "5",
+    "types": [
+      "Fire",
+      "Metal"
+    ],
+    "supertype": "Pokémon"
+  }
+}
